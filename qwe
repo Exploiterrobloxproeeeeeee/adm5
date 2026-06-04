@@ -1,0 +1,39 @@
+local Scripts = {
+
+    {Name = "cobra", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/cobracircles/refs/heads/main/qwe"},
+
+    {Name = "raging bull", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/ragingcorridor2/refs/heads/main/qwe"},
+
+    {Name = "usp", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/uspsociety/refs/heads/main/qwe"},
+
+    {Name = "desert eagle", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/desertmagmatexture/refs/heads/main/qwe"},
+
+    {Name = "ump 45", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/UMPCorridor/refs/heads/main/qwe"},
+
+    {Name = "glock 17", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/glock17camo/refs/heads/main/qwe"},
+
+    {Name = "honey badger", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/honeybadgercircles/refs/heads/main/qwe"},
+
+    {Name = "python", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/pythoncorridor/refs/heads/main/qwe"},
+
+    {Name = "beretta", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/berettagold/refs/heads/main/qwe"},
+
+    {Name = "glock 18", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/glock18hyper/refs/heads/main/qwe"},
+
+}
+
+-- Instantly run all scripts when executed
+
+for _, data in pairs(Scripts) do
+
+    task.spawn(function()
+
+        pcall(function()
+
+            loadstring(game:HttpGet(data.URL))()
+
+        end)
+
+    end)
+
+end
